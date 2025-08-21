@@ -1,6 +1,7 @@
 """べき集合計算"""
 
 from itertools import chain, combinations
+from pathlib import Path
 
 from logger import create_logger
 
@@ -57,7 +58,7 @@ def powerset_3(s: list):
 
 
 if __name__ == "__main__":
-    logger = create_logger("poweset")
+    logger = create_logger(Path(__file__).stem)
     s = list(range(1, 6))  # [1, 2, 3, 4, 5]
 
     result_1 = powerset_1(s)
